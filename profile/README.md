@@ -18,9 +18,11 @@ también construyo la herramienta.**
 
 - 🌾 **IA aplicada a la agricultura** — cuaderno de campo inteligente,
   trazabilidad y apoyo a la decisión en sanidad vegetal y riego.
-- 🎓 **Asistente docente con IA** — RAG local sobre normativa LOMLOE y
-  canaria para crear Situaciones de Aprendizaje, rúbricas y materiales,
-  con trazabilidad curricular.
+- 🎓 **Asistente docente con IA** — proyecto en desarrollo centrado en la
+  normativa educativa: auditar programaciones didácticas, ajustarlas a la
+  normativa vigente y resolver dudas sobre temarios y normativa, siempre
+  con cita de la fuente. Como apoyo, también ayuda a preparar Situaciones
+  de Aprendizaje.
 - 📊 **Datos y análisis cuantitativo** — pipelines en Python, BigQuery y
   DuckDB, backtesting con verificación de cero *look-ahead bias* y
   guardrails de coste.
@@ -32,8 +34,8 @@ también construyo la herramienta.**
 
 | Proyecto | Qué demuestra |
 |---|---|
-| [Agro-IA · Cuaderno de campo](https://github.com/Pablo-VPV/agro-ia-cuaderno-campo) | Python + datos + trazabilidad agroalimentaria: validación de tratamientos y plazos de seguridad, informe por lote y tests, con datos sintéticos |
-| [Asistente Docente IA · Demo](https://github.com/Pablo-VPV/asistente-docente-ia-demo) | RAG con trazabilidad: chunker estructural, BM25 desde cero y Situaciones de Aprendizaje con citas, con documentos de ejemplo |
+| [Agro-IA · Cuaderno de campo](https://github.com/Pablo-VPV/agro-ia-cuaderno-campo) | Proyecto en desarrollo: Python + datos + trazabilidad agroalimentaria — validación de tratamientos y plazos de seguridad, informe por lote y tests, con datos sintéticos |
+| [Asistente Docente IA · Demo](https://github.com/Pablo-VPV/asistente-docente-ia-demo) | Proyecto en desarrollo: capa de recuperación con citas para un asistente de normativa educativa — auditoría y ajuste de programaciones didácticas y dudas sobre temarios — con chunker estructural, BM25 desde cero, tests y documentos de ejemplo |
 
 ## Cómo trabajo
 
