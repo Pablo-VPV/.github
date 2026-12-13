@@ -33,6 +33,7 @@ también construyo la herramienta.**
 | Proyecto | Qué demuestra |
 |---|---|
 | [Agro-IA · Cuaderno de campo](https://github.com/Pablo-VPV/agro-ia-cuaderno-campo) | Python + datos + trazabilidad agroalimentaria: validación de tratamientos y plazos de seguridad, informe por lote y tests, con datos sintéticos |
+| [Asistente Docente IA · Demo](https://github.com/Pablo-VPV/asistente-docente-ia-demo) | RAG con trazabilidad: chunker estructural, BM25 desde cero y Situaciones de Aprendizaje con citas, con documentos de ejemplo |
 
 ## Cómo trabajo
 
