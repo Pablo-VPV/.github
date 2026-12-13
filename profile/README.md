@@ -28,6 +28,12 @@ también construyo la herramienta.**
   integraciones con Telegram y Google Workspace.
 
 
+## Proyectos destacados
+
+| Proyecto | Qué demuestra |
+|---|---|
+| [Agro-IA · Cuaderno de campo](https://github.com/Pablo-VPV/agro-ia-cuaderno-campo) | Python + datos + trazabilidad agroalimentaria: validación de tratamientos y plazos de seguridad, informe por lote y tests, con datos sintéticos |
+
 ## Cómo trabajo
 
 - Documentación de estado y decisiones en cada proyecto, para poder
