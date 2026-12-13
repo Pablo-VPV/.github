@@ -27,13 +27,6 @@ también construyo la herramienta.**
 - 🤖 **Automatización y agentes** — bots y asistentes que corren 24/7,
   integraciones con Telegram y Google Workspace.
 
-## Proyectos destacados
-
-| Proyecto | Qué demuestra |
-|---|---|
-| Agro-IA · Cuaderno de campo | Python + datos + trazabilidad agroalimentaria con datos sintéticos |
-| Asistente Docente IA (demo) | RAG, BM25, chunking, tests, normativa educativa española |
-| Wyckoff AI Detector | Diseño de investigación con control de sesgos de etiquetado |
 
 ## Cómo trabajo
 
